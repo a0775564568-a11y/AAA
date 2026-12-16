@@ -1,0 +1,62 @@
+name: Build Artist Discography
+
+on:
+  workflow_dispatch:
+    inputs:
+      artist_name:
+        description: 'שם הזמר (לדוגמה: עדן חסון)'
+        required: true
+        default: 'עדן חסון'
+        type: string
+      country:
+        description: 'קוד מדינה לחנות Apple Music'
+        required: true
+        default: 'IL'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-discography:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Fetch discography from reliable APIs
+        env:
+          ARTIST_NAME: ${{ inputs.artist_name }}
+          COUNTRY_CODE: ${{ inputs.country }}
+        run: |
+          python scripts/fetch_discography.py \
+            --artist "$ARTIST_NAME" \
+            --country "$COUNTRY_CODE" \
+            --out-dir "output"
+
+      - name: Upload discography artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: discography-files
+          path: output/
+
+      - name: Commit output files to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add output/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update discography for ${{ inputs.artist_name }}"
+            git push
+          else
+            echo "No changes to commit."
+          fi
