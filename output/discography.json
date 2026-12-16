@@ -1,0 +1,4886 @@
+{
+  "artist_query": "עדן חסון",
+  "country": "IL",
+  "generated_at_utc": "2026-12-16T11:30:03Z",
+  "artist_profiles": {
+    "apple_music": {
+      "name": "עדן חסון",
+      "itunes_id": 1180539623,
+      "itunes_url": "https://music.apple.com/il/artist/eden-hason/1180539623?uo=4"
+    },
+    "deezer": {
+      "name": "עדן חסון",
+      "deezer_id": 11443832,
+      "deezer_url": "https://www.deezer.com/artist/11443832"
+    }
+  },
+  "studio_albums": [
+    {
+      "title": "שמישהו יעצור אותי",
+      "type": "album",
+      "year": 2019,
+      "release_date": "2019-03-31",
+      "artist": "Eden Hason",
+      "track_count": 12,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שמישהו יעצור אותי",
+          "artist": "Eden Hason",
+          "duration_sec": 224
+        },
+        {
+          "disc_number": 1,
+          "track_number": 2,
+          "title": "ילדים כאלה",
+          "artist": "Eden Hason",
+          "duration_sec": 206
+        },
+        {
+          "disc_number": 1,
+          "track_number": 3,
+          "title": "שיכורים",
+          "artist": "Eden Hason",
+          "duration_sec": 186
+        },
+        {
+          "disc_number": 1,
+          "track_number": 4,
+          "title": "מתפוצץ לי הראש",
+          "artist": "Eden Hason",
+          "duration_sec": 185
+        },
+        {
+          "disc_number": 1,
+          "track_number": 5,
+          "title": "אני מבולבל",
+          "artist": "Eden Hason",
+          "duration_sec": 177
+        },
+        {
+          "disc_number": 1,
+          "track_number": 6,
+          "title": "היי DJ",
+          "artist": "Eden Hason",
+          "duration_sec": 201
+        },
+        {
+          "disc_number": 1,
+          "track_number": 7,
+          "title": "כפיות",
+          "artist": "Eden Hason",
+          "duration_sec": 180
+        },
+        {
+          "disc_number": 1,
+          "track_number": 8,
+          "title": "איך את אוהבת",
+          "artist": "Eden Hason",
+          "duration_sec": 179
+        },
+        {
+          "disc_number": 1,
+          "track_number": 9,
+          "title": "עיניים",
+          "artist": "Eden Hason",
+          "duration_sec": 202
+        },
+        {
+          "disc_number": 1,
+          "track_number": 10,
+          "title": "אצלי הכל בסדר",
+          "artist": "Eden Hason",
+          "duration_sec": 190
+        },
+        {
+          "disc_number": 1,
+          "track_number": 11,
+          "title": "זה בא אליי בלילה",
+          "artist": "Eden Hason",
+          "duration_sec": 196
+        },
+        {
+          "disc_number": 1,
+          "track_number": 12,
+          "title": "אין יותר מועדונים",
+          "artist": "Eden Hason",
+          "duration_sec": 184
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%9E%D7%99%D7%A9%D7%94%D7%95-%D7%99%D7%A2%D7%A6%D7%95%D7%A8-%D7%90%D7%95%D7%AA%D7%99/1457548947?uo=4",
+        "deezer": "https://www.deezer.com/album/91436512"
+      }
+    },
+    {
+      "title": "אלבום 2",
+      "type": "album",
+      "year": 2021,
+      "release_date": "2021-12-01",
+      "artist": "Eden Hason",
+      "track_count": 14,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "כשנגמרת הסופה",
+          "artist": "Eden Hason",
+          "duration_sec": 216
+        },
+        {
+          "disc_number": 1,
+          "track_number": 2,
+          "title": "שמפניה",
+          "artist": "Eden Hason",
+          "duration_sec": 175
+        },
+        {
+          "disc_number": 1,
+          "track_number": 3,
+          "title": "מה עבר עליי",
+          "artist": "Eden Hason",
+          "duration_sec": 213
+        },
+        {
+          "disc_number": 1,
+          "track_number": 4,
+          "title": "את חסרה לי",
+          "artist": "Eden Hason",
+          "duration_sec": 170
+        },
+        {
+          "disc_number": 1,
+          "track_number": 5,
+          "title": "איתך",
+          "artist": "Eden Hason",
+          "duration_sec": 163
+        },
+        {
+          "disc_number": 1,
+          "track_number": 6,
+          "title": "אל תשברי לי את הלב",
+          "artist": "Eden Hason",
+          "duration_sec": 161
+        },
+        {
+          "disc_number": 1,
+          "track_number": 7,
+          "title": "שבועיים",
+          "artist": "Eden Hason",
+          "duration_sec": 205
+        },
+        {
+          "disc_number": 1,
+          "track_number": 8,
+          "title": "סיבובים",
+          "artist": "Eden Hason",
+          "duration_sec": 185
+        },
+        {
+          "disc_number": 1,
+          "track_number": 9,
+          "title": "שקיעות אדומות",
+          "artist": "Eden Hason",
+          "duration_sec": 213
+        },
+        {
+          "disc_number": 1,
+          "track_number": 10,
+          "title": "גדל לי קצת זקן",
+          "artist": "Eden Hason",
+          "duration_sec": 198
+        },
+        {
+          "disc_number": 1,
+          "track_number": 11,
+          "title": "נוריד ת'חולצה",
+          "artist": "Eden Hason",
+          "duration_sec": 158
+        },
+        {
+          "disc_number": 1,
+          "track_number": 12,
+          "title": "שימי פס",
+          "artist": "Eden Hason & Ella Lee",
+          "duration_sec": 192
+        },
+        {
+          "disc_number": 1,
+          "track_number": 13,
+          "title": "מבטיח",
+          "artist": "Eden Hason",
+          "duration_sec": 187
+        },
+        {
+          "disc_number": 1,
+          "track_number": 14,
+          "title": "מדליקה לי הכל",
+          "artist": "Eden Hason",
+          "duration_sec": 205
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%9C%D7%91%D7%95%D7%9D-2/1598116434?uo=4",
+        "deezer": "https://www.deezer.com/album/276770392"
+      }
+    },
+    {
+      "title": "תדר 4",
+      "type": "album",
+      "year": 2025,
+      "release_date": "2025-02-10",
+      "artist": "Eden Hason",
+      "track_count": 14,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "הפעם זה זה",
+          "artist": "Eden Hason",
+          "duration_sec": 199
+        },
+        {
+          "disc_number": 1,
+          "track_number": 2,
+          "title": "תדר",
+          "artist": "Eden Hason",
+          "duration_sec": 179
+        },
+        {
+          "disc_number": 1,
+          "track_number": 3,
+          "title": "חברה משוגעת",
+          "artist": "Eden Hason & Margalit Tzan׳ani",
+          "duration_sec": 160
+        },
+        {
+          "disc_number": 1,
+          "track_number": 4,
+          "title": "על הקצה",
+          "artist": "Eden Hason & Anna Zak",
+          "duration_sec": 146
+        },
+        {
+          "disc_number": 1,
+          "track_number": 5,
+          "title": "אלף אהבות",
+          "artist": "Eden Hason",
+          "duration_sec": 195
+        },
+        {
+          "disc_number": 1,
+          "track_number": 6,
+          "title": "אוויר לנשימה",
+          "artist": "Eden Hason",
+          "duration_sec": 183
+        },
+        {
+          "disc_number": 1,
+          "track_number": 7,
+          "title": "תאהב עד הסוף",
+          "artist": "Eden Hason",
+          "duration_sec": 191
+        },
+        {
+          "disc_number": 1,
+          "track_number": 8,
+          "title": "טוב לי ורע לי",
+          "artist": "Eden Hason",
+          "duration_sec": 196
+        },
+        {
+          "disc_number": 1,
+          "track_number": 9,
+          "title": "עושה רק מה שבא לך",
+          "artist": "Eden Hason",
+          "duration_sec": 167
+        },
+        {
+          "disc_number": 1,
+          "track_number": 10,
+          "title": "שיכורים כל הלילה",
+          "artist": "Eden Hason",
+          "duration_sec": 170
+        },
+        {
+          "disc_number": 1,
+          "track_number": 11,
+          "title": "צאי תחגגי",
+          "artist": "Eden Hason",
+          "duration_sec": 164
+        },
+        {
+          "disc_number": 1,
+          "track_number": 12,
+          "title": "איזו כוכבת",
+          "artist": "Eden Hason",
+          "duration_sec": 150
+        },
+        {
+          "disc_number": 1,
+          "track_number": 13,
+          "title": "החיים חזקים מהכל",
+          "artist": "Eden Hason",
+          "duration_sec": 219
+        },
+        {
+          "disc_number": 1,
+          "track_number": 14,
+          "title": "הכל זורם הלילה",
+          "artist": "Eden Hason",
+          "duration_sec": 190
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%AA%D7%93%D7%A8-4/1793377136?uo=4",
+        "deezer": "https://www.deezer.com/album/705009981"
+      }
+    }
+  ],
+  "eps": [],
+  "live_albums": [
+    {
+      "title": "שמש תיכנס (feat. Eden Hason) [גלגלייב]",
+      "type": "live_album",
+      "year": 2020,
+      "release_date": "2020-03-29",
+      "artist": "Keren Peles",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שמש תיכנס (feat. Eden Hason) [גלגלייב]",
+          "artist": "Keren Peles",
+          "duration_sec": 196
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%9E%D7%A9-%D7%AA%D7%99%D7%9B%D7%A0%D7%A1-feat-eden-hason-%D7%92%D7%9C%D7%92%D7%9C%D7%99%D7%99%D7%91-single/1505187819?uo=4"
+      }
+    },
+    {
+      "title": "מנורה לייב 2021 (Live)",
+      "type": "live_album",
+      "year": 2021,
+      "release_date": "2021-08-01",
+      "artist": "Eden Hason",
+      "track_count": 6,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מדליקה לי הכל & כולנו רוצים אהבה (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 440
+        },
+        {
+          "disc_number": 1,
+          "track_number": 2,
+          "title": "ילדים כאלה & עיניים (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 484
+        },
+        {
+          "disc_number": 1,
+          "track_number": 3,
+          "title": "מבטיח & באור גדול & את חסרה לי (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 673
+        },
+        {
+          "disc_number": 1,
+          "track_number": 4,
+          "title": "פילטרים יפים (Live)",
+          "artist": "Eden Hason & Eden Ben Zaken",
+          "duration_sec": 187
+        },
+        {
+          "disc_number": 1,
+          "track_number": 5,
+          "title": "כשנגמרת הסופה (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 190
+        },
+        {
+          "disc_number": 1,
+          "track_number": 6,
+          "title": "שושנים עצובות & מכל האהבות (Live)",
+          "artist": "Eden Hason & Idan Raichel",
+          "duration_sec": 318
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%A0%D7%95%D7%A8%D7%94-%D7%9C%D7%99%D7%99%D7%91-2021-live/1613196703?uo=4",
+        "deezer": "https://www.deezer.com/album/301185607"
+      }
+    },
+    {
+      "title": "מה פספסתי (מנורה לייב)",
+      "type": "live_album",
+      "year": 2021,
+      "release_date": "2021-12-09",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מה פספסתי (מנורה לייב)",
+          "artist": "Eden Hason",
+          "duration_sec": 146
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%94-%D7%A4%D7%A1%D7%A4%D7%A1%D7%AA%D7%99-%D7%9E%D7%A0%D7%95%D7%A8%D7%94-%D7%9C%D7%99%D7%99%D7%91-single/1620951953?uo=4",
+        "deezer": "https://www.deezer.com/album/313617527"
+      }
+    },
+    {
+      "title": "באתי להציל אותך (מנורה לייב)",
+      "type": "live_album",
+      "year": 2021,
+      "release_date": "2021-12-14",
+      "artist": "Eden Hason, שחר סאול & Agam Buhbut",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "באתי להציל אותך (מנורה לייב)",
+          "artist": "Eden Hason, שחר סאול & Agam Buhbut",
+          "duration_sec": 220
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%91%D7%90%D7%AA%D7%99-%D7%9C%D7%94%D7%A6%D7%99%D7%9C-%D7%90%D7%95%D7%AA%D7%9A-%D7%9E%D7%A0%D7%95%D7%A8%D7%94-%D7%9C%D7%99%D7%99%D7%91-single/1621182229?uo=4",
+        "deezer": "https://www.deezer.com/album/314017807"
+      }
+    },
+    {
+      "title": "עושה לי צרות (לייב)",
+      "type": "live_album",
+      "year": 2022,
+      "release_date": "2022-11-06",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "עושה לי צרות (לייב)",
+          "artist": "Eden Hason",
+          "duration_sec": 175
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%95%D7%A9%D7%94-%D7%9C%D7%99-%D7%A6%D7%A8%D7%95%D7%AA-%D7%9C%D7%99%D7%99%D7%91-single/1655886035?uo=4",
+        "deezer": "https://www.deezer.com/album/378559107"
+      }
+    },
+    {
+      "title": "אני מבולבל (מנורה לייב)",
+      "type": "live_album",
+      "year": 2023,
+      "release_date": "2023-03-23",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אני מבולבל (מנורה לייב)",
+          "artist": "Eden Hason",
+          "duration_sec": 204
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%A0%D7%99-%D7%9E%D7%91%D7%95%D7%9C%D7%91%D7%9C-%D7%9E%D7%A0%D7%95%D7%A8%D7%94-%D7%9C%D7%99%D7%99%D7%91-single/1686021687?uo=4",
+        "deezer": "https://www.deezer.com/album/436679897"
+      }
+    },
+    {
+      "title": "איתך & תחזרי מהר (מנורה לייב)",
+      "type": "live_album",
+      "year": 2023,
+      "release_date": "2023-03-24",
+      "artist": "Eden Hason & Osher Cohen",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "איתך & תחזרי מהר (מנורה לייב)",
+          "artist": "Eden Hason & Osher Cohen",
+          "duration_sec": 216
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%99%D7%AA%D7%9A-%D7%AA%D7%97%D7%96%D7%A8%D7%99-%D7%9E%D7%94%D7%A8-%D7%9E%D7%A0%D7%95%D7%A8%D7%94-%D7%9C%D7%99%D7%99%D7%91-single/1681642350?uo=4",
+        "deezer": "https://www.deezer.com/album/428158387"
+      }
+    },
+    {
+      "title": "מנורה 360 (Live)",
+      "type": "live_album",
+      "year": 2023,
+      "release_date": "2023-03-24",
+      "artist": "Eden Hason",
+      "track_count": 12,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "פתיחה + שקיעות אדומות + באור גדול (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 536
+        },
+        {
+          "disc_number": 1,
+          "track_number": 2,
+          "title": "את חסרה לי + מה פספסתי + בואי נישן על זה (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 557
+        },
+        {
+          "disc_number": 1,
+          "track_number": 3,
+          "title": "אני מבולבל (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 206
+        },
+        {
+          "disc_number": 1,
+          "track_number": 4,
+          "title": "ילדים כאלה (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 238
+        },
+        {
+          "disc_number": 1,
+          "track_number": 5,
+          "title": "מחרוזת שיכורים + היי די ג'יי (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 601
+        },
+        {
+          "disc_number": 1,
+          "track_number": 6,
+          "title": "עושה לי צרות (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 248
+        },
+        {
+          "disc_number": 1,
+          "track_number": 7,
+          "title": "סיבובים (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 227
+        },
+        {
+          "disc_number": 1,
+          "track_number": 8,
+          "title": "אין יותר מועדונים (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 240
+        },
+        {
+          "disc_number": 1,
+          "track_number": 9,
+          "title": "עד שתבואי עד אליי (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 402
+        },
+        {
+          "disc_number": 1,
+          "track_number": 10,
+          "title": "אז מה עכשיו (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 172
+        },
+        {
+          "disc_number": 1,
+          "track_number": 11,
+          "title": "גדל לי קצת זקן (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 230
+        },
+        {
+          "disc_number": 1,
+          "track_number": 12,
+          "title": "מחרוזת סיום - כשנגמרת הסופה + כפיות + שימי פס + שמישהו יעצור אותי (Live)",
+          "artist": "Eden Hason",
+          "duration_sec": 790
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%A0%D7%95%D7%A8%D7%94-360-live/1713609306?uo=4",
+        "deezer": "https://www.deezer.com/album/504784511"
+      }
+    },
+    {
+      "title": "עד שתבואי עד אליי (מנורה לייב)",
+      "type": "live_album",
+      "year": 2023,
+      "release_date": "2023-03-24",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "עד שתבואי עד אליי (מנורה לייב)",
+          "artist": "Eden Hason",
+          "duration_sec": 207
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%93-%D7%A9%D7%AA%D7%91%D7%95%D7%90%D7%99-%D7%A2%D7%93-%D7%90%D7%9C%D7%99%D7%99-%D7%9E%D7%A0%D7%95%D7%A8%D7%94-%D7%9C%D7%99%D7%99%D7%91-single/1680486307?uo=4",
+        "deezer": "https://www.deezer.com/album/425081517"
+      }
+    },
+    {
+      "title": "פילטרים יפים + בא לי לחבק אותך + עושה לי צרות (Live)",
+      "type": "live_album",
+      "year": 2023,
+      "release_date": "2023-07-20",
+      "artist": "Eden Ben Zaken & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "פילטרים יפים + בא לי לחבק אותך + עושה לי צרות (Live)",
+          "artist": "Eden Ben Zaken & Eden Hason",
+          "duration_sec": 338
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D-%D7%99%D7%A4%D7%99%D7%9D-%D7%91%D7%90-%D7%9C%D7%99-%D7%9C%D7%97%D7%91%D7%A7-%D7%90%D7%95%D7%AA%D7%9A-%D7%A2%D7%95%D7%A9%D7%94-%D7%9C%D7%99-%D7%A6%D7%A8%D7%95%D7%AA-live-single/1698106942?uo=4"
+      }
+    },
+    {
+      "title": "מחרוזת עם ישראל (מתוך המופע בהיכל מנורה)",
+      "type": "live_album",
+      "year": 2024,
+      "release_date": "2024-02-19",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מחרוזת עם ישראל (מתוך המופע בהיכל מנורה)",
+          "artist": "Eden Hason",
+          "duration_sec": 326
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%97%D7%A8%D7%95%D7%96%D7%AA-%D7%A2%D7%9D-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%AA%D7%95%D7%9A-%D7%94%D7%9E%D7%95%D7%A4%D7%A2-%D7%91%D7%94%D7%99%D7%9B%D7%9C-%D7%9E%D7%A0%D7%95%D7%A8%D7%94-single/1731974542?uo=4",
+        "deezer": "https://www.deezer.com/album/550180472"
+      }
+    },
+    {
+      "title": "רבות הדרכים / עושה לי צרות (Live)",
+      "type": "live_album",
+      "year": 2024,
+      "release_date": "2024-05-07",
+      "artist": "Odeya, Eden Hason & Daniel Salomon",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "רבות הדרכים / עושה לי צרות (Live)",
+          "artist": "Odeya, Eden Hason & Daniel Salomon",
+          "duration_sec": 378
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A8%D7%91%D7%95%D7%AA-%D7%94%D7%93%D7%A8%D7%9B%D7%99%D7%9D-%D7%A2%D7%95%D7%A9%D7%94-%D7%9C%D7%99-%D7%A6%D7%A8%D7%95%D7%AA-live-single/1744328290?uo=4"
+      }
+    },
+    {
+      "title": "מגדלים - לייב מבריכת הסולטן",
+      "type": "live_album",
+      "year": 2024,
+      "release_date": "2024-09-28",
+      "artist": "Stilla, Ness & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מגדלים - לייב מבריכת הסולטן",
+          "artist": "Stilla, Ness & Eden Hason",
+          "duration_sec": 164
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%92%D7%93%D7%9C%D7%99%D7%9D-%D7%9C%D7%99%D7%99%D7%91-%D7%9E%D7%91%D7%A8%D7%99%D7%9B%D7%AA-%D7%94%D7%A1%D7%95%D7%9C%D7%98%D7%9F-single/1770854546?uo=4",
+        "deezer": "https://www.deezer.com/album/648909771"
+      }
+    },
+    {
+      "title": "בחיבק (לייב בגלגלצ)",
+      "type": "live_album",
+      "year": 2025,
+      "release_date": "2025-03-05",
+      "artist": "תמר ריילי, Eden Hason & גלגלצ",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "בחיבק (לייב בגלגלצ)",
+          "artist": "תמר ריילי, Eden Hason & גלגלצ",
+          "duration_sec": 193
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%91%D7%97%D7%99%D7%91%D7%A7-%D7%9C%D7%99%D7%99%D7%91-%D7%91%D7%92%D7%9C%D7%92%D7%9C%D7%A6-single/1800428772?uo=4",
+        "deezer": "https://www.deezer.com/album/722756871"
+      }
+    },
+    {
+      "title": "פילטרים יפים (הפודקאסט של תמר ויונתן) [Live]",
+      "type": "live_album",
+      "year": 2025,
+      "release_date": "2025-05-20",
+      "artist": "Tamar Yahalomy, Yonatan Kalimi & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "פילטרים יפים (הפודקאסט של תמר ויונתן) [Live]",
+          "artist": "Tamar Yahalomy, Yonatan Kalimi & Eden Hason",
+          "duration_sec": 163
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D-%D7%99%D7%A4%D7%99%D7%9D-%D7%94%D7%A4%D7%95%D7%93%D7%A7%D7%90%D7%A1%D7%98-%D7%A9%D7%9C-%D7%AA%D7%9E%D7%A8-%D7%95%D7%99%D7%95%D7%A0%D7%AA%D7%9F-live-single/1815578086?uo=4"
+      }
+    },
+    {
+      "title": "איך שהיא רוקדת (Live)",
+      "type": "live_album",
+      "year": 2026,
+      "release_date": "2026-06-30",
+      "artist": "Eden Hason & Agam Buhbut",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "איך שהיא רוקדת (Live)",
+          "artist": "Eden Hason & Agam Buhbut",
+          "duration_sec": 232
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%99%D7%9A-%D7%A9%D7%94%D7%99%D7%90-%D7%A8%D7%95%D7%A7%D7%93%D7%AA-live-single/6785885925?uo=4",
+        "deezer": "https://www.deezer.com/album/1017919371"
+      }
+    },
+    {
+      "title": "כולי תפילה & בן של מלך (בריכת הסולטן לייב)",
+      "type": "live_album",
+      "year": 2026,
+      "release_date": "2026-08-19",
+      "artist": "Eden Hason & Meydad Tasa",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "כולי תפילה & בן של מלך (בריכת הסולטן לייב)",
+          "artist": "Eden Hason & Meydad Tasa",
+          "duration_sec": 325
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9B%D7%95%D7%9C%D7%99-%D7%AA%D7%A4%D7%99%D7%9C%D7%94-%D7%91%D7%9F-%D7%A9%D7%9C-%D7%9E%D7%9C%D7%9A-%D7%91%D7%A8%D7%99%D7%9B%D7%AA-%D7%94%D7%A1%D7%95%D7%9C%D7%98%D7%9F-%D7%9C%D7%99%D7%99%D7%91-single/6803060360?uo=4",
+        "deezer": "https://www.deezer.com/album/1057902772"
+      }
+    },
+    {
+      "title": "בעיר שלי (לייב היכל מנורה)",
+      "type": "live_album",
+      "year": 2026,
+      "release_date": "2026-10-04",
+      "artist": "Noam Bettan & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "בעיר שלי (לייב היכל מנורה)",
+          "artist": "Noam Bettan & Eden Hason",
+          "duration_sec": 246
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%91%D7%A2%D7%99%D7%A8-%D7%A9%D7%9C%D7%99-%D7%9C%D7%99%D7%99%D7%91-%D7%94%D7%99%D7%9B%D7%9C-%D7%9E%D7%A0%D7%95%D7%A8%D7%94-single/6818993791?uo=4"
+      }
+    }
+  ],
+  "remix_albums": [
+    {
+      "title": "עדן חסון הרמיקסים (The Roni Meller Version)",
+      "type": "remix_album",
+      "year": 2023,
+      "release_date": "2023-09-21",
+      "artist": "Eden Hason & Roni Meller",
+      "track_count": 16,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אז מה עכשיו (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 176
+        },
+        {
+          "disc_number": 1,
+          "track_number": 2,
+          "title": "איתך (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 250
+        },
+        {
+          "disc_number": 1,
+          "track_number": 3,
+          "title": "אל תשברי לי את הלב (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 200
+        },
+        {
+          "disc_number": 1,
+          "track_number": 4,
+          "title": "בואי נישן על זה (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 187
+        },
+        {
+          "disc_number": 1,
+          "track_number": 5,
+          "title": "זה בא אליי בלילה (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 177
+        },
+        {
+          "disc_number": 1,
+          "track_number": 6,
+          "title": "חישגוזים (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 188
+        },
+        {
+          "disc_number": 1,
+          "track_number": 7,
+          "title": "ישיבות (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 152
+        },
+        {
+          "disc_number": 1,
+          "track_number": 8,
+          "title": "כפיות (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 179
+        },
+        {
+          "disc_number": 1,
+          "track_number": 9,
+          "title": "מבטיח (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 175
+        },
+        {
+          "disc_number": 1,
+          "track_number": 10,
+          "title": "מדליקה לי הכל (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 216
+        },
+        {
+          "disc_number": 1,
+          "track_number": 11,
+          "title": "עד שתבואי עד אליי (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 177
+        },
+        {
+          "disc_number": 1,
+          "track_number": 12,
+          "title": "ככה כל יום (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 153
+        },
+        {
+          "disc_number": 1,
+          "track_number": 13,
+          "title": "עושה לי צרות (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 195
+        },
+        {
+          "disc_number": 1,
+          "track_number": 14,
+          "title": "עיניים (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 189
+        },
+        {
+          "disc_number": 1,
+          "track_number": 15,
+          "title": "שמפניה (The Roni Meller Version)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 213
+        },
+        {
+          "disc_number": 1,
+          "track_number": 16,
+          "title": "אל יקר (The Roni Meller Version)",
+          "artist": "Eden Hason, Roni Meller & Mor",
+          "duration_sec": 202
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%93%D7%9F-%D7%97%D7%A1%D7%95%D7%9F-%D7%94%D7%A8%D7%9E%D7%99%D7%A7%D7%A1%D7%99%D7%9D-the-roni-meller-version/1708475621?uo=4",
+        "deezer": "https://www.deezer.com/album/491008255"
+      }
+    },
+    {
+      "title": "עדן חסון הרמיקסים (חלק 2)",
+      "type": "remix_album",
+      "year": 2024,
+      "release_date": "2024-11-28",
+      "artist": "Eden Hason & Roni Meller",
+      "track_count": 9,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לא תראה אותי בוכה (Remix By Roni Meller)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 178
+        },
+        {
+          "disc_number": 1,
+          "track_number": 2,
+          "title": "מה עשית לי (Remix By Roni Meller)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 185
+        },
+        {
+          "disc_number": 1,
+          "track_number": 3,
+          "title": "חורף באילת (Remix By Roni Meller)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 185
+        },
+        {
+          "disc_number": 1,
+          "track_number": 4,
+          "title": "אין אותי (Remix By Roni Meller)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 165
+        },
+        {
+          "disc_number": 1,
+          "track_number": 5,
+          "title": "צוחקת ובוכה (Remix By Roni Meller)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 189
+        },
+        {
+          "disc_number": 1,
+          "track_number": 6,
+          "title": "אהובה שלי (Remix By Roni Meller)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 200
+        },
+        {
+          "disc_number": 1,
+          "track_number": 7,
+          "title": "החיים לפני (Remix By Roni Meller)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 178
+        },
+        {
+          "disc_number": 1,
+          "track_number": 8,
+          "title": "אין מרחק בינינו (Remix By Roni Meller)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 181
+        },
+        {
+          "disc_number": 1,
+          "track_number": 9,
+          "title": "סוף סוף אני (Remix By Roni Meller)",
+          "artist": "Eden Hason & Roni Meller",
+          "duration_sec": 220
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%93%D7%9F-%D7%97%D7%A1%D7%95%D7%9F-%D7%94%D7%A8%D7%9E%D7%99%D7%A7%D7%A1%D7%99%D7%9D-%D7%97%D7%9C%D7%A7-2/1782398945?uo=4",
+        "deezer": "https://www.deezer.com/album/676774281"
+      }
+    }
+  ],
+  "compilations": [],
+  "standalone_singles": [
+    {
+      "title": "גם וגם",
+      "type": "single",
+      "year": 2018,
+      "release_date": "2018-11-22",
+      "artist": "MaZeZe & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "גם וגם",
+          "artist": "MaZeZe & Eden Hason",
+          "duration_sec": 178
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%92%D7%9D-%D7%95%D7%92%D7%9D-single/1443869472?uo=4",
+        "deezer": "https://www.deezer.com/album/79386032"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "Girls Like You",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-01-02",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "Girls Like You",
+          "artist": "Eden Hason",
+          "duration_sec": 177
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/girls-like-you-single/1448267791?uo=4",
+        "deezer": "https://www.deezer.com/album/83204262"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "DJ היי",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-01-29",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "DJ היי",
+          "artist": "Eden Hason",
+          "duration_sec": 201
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/dj-%D7%94%D7%99%D7%99-single/1450999869?uo=4",
+        "deezer": "https://www.deezer.com/album/85820012"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שונה מהנוף",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-07-03",
+      "artist": "Eden Ben Zaken & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שונה מהנוף",
+          "artist": "Eden Ben Zaken & Eden Hason",
+          "duration_sec": 175
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%95%D7%A0%D7%94-%D7%9E%D7%94%D7%A0%D7%95%D7%A3-single/1471329396?uo=4",
+        "deezer": "https://www.deezer.com/album/102364782"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "הלב שלי",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-09-19",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "הלב שלי",
+          "artist": "Eden Hason",
+          "duration_sec": 203
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%94%D7%9C%D7%91-%D7%A9%D7%9C%D7%99-single/1480827990?uo=4",
+        "deezer": "https://www.deezer.com/album/111936142"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "Señorita",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-12-23",
+      "artist": "Eden Ben Zaken & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "Señorita",
+          "artist": "Eden Ben Zaken & Eden Hason",
+          "duration_sec": 213
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/se%C3%B1orita-single/1492906033?uo=4",
+        "deezer": "https://www.deezer.com/album/124280962"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אל תעזבי ידיים",
+      "type": "single",
+      "year": 2020,
+      "release_date": "2020-08-05",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אל תעזבי ידיים",
+          "artist": "Eden Hason",
+          "duration_sec": 176
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%9C-%D7%AA%D7%A2%D7%96%D7%91%D7%99-%D7%99%D7%93%D7%99%D7%99%D7%9D-single/1526755713?uo=4",
+        "deezer": "https://www.deezer.com/album/165590832"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "באור גדול",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-02-11",
+      "artist": "Eyal Golan & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "באור גדול",
+          "artist": "Eyal Golan & Eden Hason",
+          "duration_sec": 190
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%91%D7%90%D7%95%D7%A8-%D7%92%D7%93%D7%95%D7%9C-single/1737760321?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שושנים עצובות (ישראל בידור)",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-04-11",
+      "artist": "Eden Hason, Jasmin Moallem & ישראל בידור",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שושנים עצובות (ישראל בידור)",
+          "artist": "Eden Hason, Jasmin Moallem & ישראל בידור",
+          "duration_sec": 209
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%95%D7%A9%D7%A0%D7%99%D7%9D-%D7%A2%D7%A6%D7%95%D7%91%D7%95%D7%AA-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91%D7%99%D7%93%D7%95%D7%A8-single/1562146946?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "על כפיו יביא",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-05-27",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "על כפיו יביא",
+          "artist": "Eden Hason",
+          "duration_sec": 208
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%9C-%D7%9B%D7%A4%D7%99%D7%95-%D7%99%D7%91%D7%99%D7%90-single/1563939489?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שימי פס (Itay Galo Remix)",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-07-01",
+      "artist": "Eden Hason, Ella Lee & Itay Galo",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שימי פס (Itay Galo Remix)",
+          "artist": "Eden Hason, Ella Lee & Itay Galo",
+          "duration_sec": 304
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%99%D7%9E%D7%99-%D7%A4%D7%A1-itay-galo-remix-single/1574476241?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "לא מרגיש טוב",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-11-28",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לא מרגיש טוב",
+          "artist": "Eden Hason",
+          "duration_sec": 160
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%90-%D7%9E%D7%A8%D7%92%D7%99%D7%A9-%D7%98%D7%95%D7%91-single/1596609590?uo=4",
+        "deezer": "https://www.deezer.com/album/274097352"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "פילטרים יפים",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-12-04",
+      "artist": "Eden Ben Zaken & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "פילטרים יפים",
+          "artist": "Eden Ben Zaken & Eden Hason",
+          "duration_sec": 183
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D-%D7%99%D7%A4%D7%99%D7%9D-single/1598730967?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "מה פספסתי",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-12-09",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מה פספסתי",
+          "artist": "Eden Hason",
+          "duration_sec": 140
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%94-%D7%A4%D7%A1%D7%A4%D7%A1%D7%AA%D7%99-single/1599533893?uo=4",
+        "deezer": "https://www.deezer.com/album/279140282"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "כולנו רוצים אהבה",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-12-16",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "כולנו רוצים אהבה",
+          "artist": "Eden Hason",
+          "duration_sec": 182
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9B%D7%95%D7%9C%D7%A0%D7%95-%D7%A8%D7%95%D7%A6%D7%99%D7%9D-%D7%90%D7%94%D7%91%D7%94-single/1600683456?uo=4",
+        "deezer": "https://www.deezer.com/album/280878521"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "ככה כל יום",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-02-09",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "ככה כל יום",
+          "artist": "Eden Hason",
+          "duration_sec": 175
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9B%D7%9B%D7%94-%D7%9B%D7%9C-%D7%99%D7%95%D7%9D-single/1608053900?uo=4",
+        "deezer": "https://www.deezer.com/album/292158902"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "בואי נישן על זה",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-04-12",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "בואי נישן על זה",
+          "artist": "Eden Hason",
+          "duration_sec": 142
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%91%D7%95%D7%90%D7%99-%D7%A0%D7%99%D7%A9%D7%9F-%D7%A2%D7%9C-%D7%96%D7%94-single/1617169691?uo=4",
+        "deezer": "https://www.deezer.com/album/307328337"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "עושה לי צרות",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-05-22",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "עושה לי צרות",
+          "artist": "Eden Hason",
+          "duration_sec": 158
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%95%D7%A9%D7%94-%D7%9C%D7%99-%D7%A6%D7%A8%D7%95%D7%AA-single/1625553720?uo=4",
+        "deezer": "https://www.deezer.com/album/320505017"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "מטפסים על הקירות",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-08-09",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מטפסים על הקירות",
+          "artist": "Eden Hason",
+          "duration_sec": 167
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%98%D7%A4%D7%A1%D7%99%D7%9D-%D7%A2%D7%9C-%D7%94%D7%A7%D7%99%D7%A8%D7%95%D7%AA-single/1638298002?uo=4",
+        "deezer": "https://www.deezer.com/album/343545427"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אל יקר",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-09-22",
+      "artist": "Mor & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אל יקר",
+          "artist": "Mor & Eden Hason",
+          "duration_sec": 181
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%9C-%D7%99%D7%A7%D7%A8-single/1646090283?uo=4",
+        "deezer": "https://www.deezer.com/album/358443397"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "את חסרה לי & אורות",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-10-02",
+      "artist": "Avraham Tal & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "את חסרה לי & אורות",
+          "artist": "Avraham Tal & Eden Hason",
+          "duration_sec": 269
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%AA-%D7%97%D7%A1%D7%A8%D7%94-%D7%9C%D7%99-%D7%90%D7%95%D7%A8%D7%95%D7%AA-single/1647867717?uo=4",
+        "deezer": "https://www.deezer.com/album/362094157"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "עד שתבואי עד אליי",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-11-29",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "עד שתבואי עד אליי",
+          "artist": "Eden Hason",
+          "duration_sec": 199
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%93-%D7%A9%D7%AA%D7%91%D7%95%D7%90%D7%99-%D7%A2%D7%93-%D7%90%D7%9C%D7%99%D7%99-single/1656238033?uo=4",
+        "deezer": "https://www.deezer.com/album/379713937"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שוב",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-02-21",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שוב",
+          "artist": "Eden Hason",
+          "duration_sec": 191
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%95%D7%91-single/1671767822?uo=4",
+        "deezer": "https://www.deezer.com/album/407634717"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אז מה עכשיו",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-03-14",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אז מה עכשיו",
+          "artist": "Eden Hason",
+          "duration_sec": 151
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%96-%D7%9E%D7%94-%D7%A2%D7%9B%D7%A9%D7%99%D7%95-single/1677055807?uo=4",
+        "deezer": "https://www.deezer.com/album/416921817"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "לאהוב אותך כל יום",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-05-18",
+      "artist": "Doli & Penn & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לאהוב אותך כל יום",
+          "artist": "Doli & Penn & Eden Hason",
+          "duration_sec": 212
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%90%D7%94%D7%95%D7%91-%D7%90%D7%95%D7%AA%D7%9A-%D7%9B%D7%9C-%D7%99%D7%95%D7%9D-single/1688447577?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "חישגוזים",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-06-22",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "חישגוזים",
+          "artist": "Eden Hason",
+          "duration_sec": 172
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%97%D7%99%D7%A9%D7%92%D7%95%D7%96%D7%99%D7%9D-single/1693044037?uo=4",
+        "deezer": "https://www.deezer.com/album/454224175"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "החיים לפניי",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-06-25",
+      "artist": "Eden Hason & Itay Galo",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "החיים לפניי",
+          "artist": "Eden Hason & Itay Galo",
+          "duration_sec": 177
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%94%D7%97%D7%99%D7%99%D7%9D-%D7%9C%D7%A4%D7%A0%D7%99%D7%99-single/1694113168?uo=4",
+        "deezer": "https://www.deezer.com/album/456870095"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "לא תראה אותי בוכה",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-06-25",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לא תראה אותי בוכה",
+          "artist": "Eden Hason",
+          "duration_sec": 219
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%90-%D7%AA%D7%A8%D7%90%D7%94-%D7%90%D7%95%D7%AA%D7%99-%D7%91%D7%95%D7%9B%D7%94-single/1694025730?uo=4",
+        "deezer": "https://www.deezer.com/album/456870075"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "ישיבות",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-07-13",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "ישיבות",
+          "artist": "Eden Hason",
+          "duration_sec": 150
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%99%D7%A9%D7%99%D7%91%D7%95%D7%AA-single/1696625030?uo=4",
+        "deezer": "https://www.deezer.com/album/462864995"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "לא שותה לא מעשן",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-07-13",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לא שותה לא מעשן",
+          "artist": "Eden Hason",
+          "duration_sec": 174
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%90-%D7%A9%D7%95%D7%AA%D7%94-%D7%9C%D7%90-%D7%9E%D7%A2%D7%A9%D7%9F-single/1696624812?uo=4",
+        "deezer": "https://www.deezer.com/album/462865015"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "לא תראה אותי בוכה (Rock N Roll cover version)",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-08-21",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לא תראה אותי בוכה (Rock N Roll cover version)",
+          "artist": "Eden Hason",
+          "duration_sec": 95
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%90-%D7%AA%D7%A8%D7%90%D7%94-%D7%90%D7%95%D7%AA%D7%99-%D7%91%D7%95%D7%9B%D7%94-rock-n-roll-cover-version-single/1703568583?uo=4",
+        "deezer": "https://www.deezer.com/album/478736955"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שניפגש רק בשמחות",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-09-12",
+      "artist": "Hadag Nahash & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שניפגש רק בשמחות",
+          "artist": "Hadag Nahash & Eden Hason",
+          "duration_sec": 194
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%A0%D7%99%D7%A4%D7%92%D7%A9-%D7%A8%D7%A7-%D7%91%D7%A9%D7%9E%D7%97%D7%95%D7%AA-single/1705701298?uo=4",
+        "deezer": "https://www.deezer.com/album/484199315"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אנחנו זה גורל",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-11-12",
+      "artist": "Sarit Hadad & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אנחנו זה גורל",
+          "artist": "Sarit Hadad & Eden Hason",
+          "duration_sec": 198
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%A0%D7%97%D7%A0%D7%95-%D7%96%D7%94-%D7%92%D7%95%D7%A8%D7%9C-single/1715916789?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "מילה טובה (feat. Assaf Amdursky, Keren Peles, Ran Danker, Eden Hason, Shiri Maimon & Itay Levi)",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-11-21",
+      "artist": "הכוכב הבא",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מילה טובה (feat. Assaf Amdursky, Keren Peles, Ran Danker, Eden Hason, Shiri Maimon & Itay Levi)",
+          "artist": "הכוכב הבא",
+          "duration_sec": 170
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%99%D7%9C%D7%94-%D7%98%D7%95%D7%91%D7%94-feat-assaf-amdursky-keren-peles-ran-danker/1717576396?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אהובה שלי",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-12-10",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אהובה שלי",
+          "artist": "Eden Hason",
+          "duration_sec": 220
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%94%D7%95%D7%91%D7%94-%D7%A9%D7%9C%D7%99-single/1719966251?uo=4",
+        "deezer": "https://www.deezer.com/album/520627882"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "צוחקת ובוכה",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-01-30",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "צוחקת ובוכה",
+          "artist": "Eden Hason",
+          "duration_sec": 236
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A6%D7%95%D7%97%D7%A7%D7%AA-%D7%95%D7%91%D7%95%D7%9B%D7%94-single/1728010169?uo=4",
+        "deezer": "https://www.deezer.com/album/540986062"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אין אותי",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-04-11",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אין אותי",
+          "artist": "Eden Hason",
+          "duration_sec": 181
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%99%D7%9F-%D7%90%D7%95%D7%AA%D7%99-single/1740475964?uo=4",
+        "deezer": "https://www.deezer.com/album/571564431"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שיבולים (מתוך טקס פרס ישראל 2024)",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-05-20",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שיבולים (מתוך טקס פרס ישראל 2024)",
+          "artist": "Eden Hason",
+          "duration_sec": 210
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%99%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%9E%D7%AA%D7%95%D7%9A-%D7%98%D7%A7%D7%A1-%D7%A4%D7%A8%D7%A1-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-2024-single/1747557069?uo=4",
+        "deezer": "https://www.deezer.com/album/590166062"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "חורף באילת",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-06-17",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "חורף באילת",
+          "artist": "Eden Hason",
+          "duration_sec": 188
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%97%D7%95%D7%A8%D7%A3-%D7%91%D7%90%D7%99%D7%9C%D7%AA-single/1751468390?uo=4",
+        "deezer": "https://www.deezer.com/album/599983152"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "מה עשית לי",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-06-17",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מה עשית לי",
+          "artist": "Eden Hason",
+          "duration_sec": 161
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%94-%D7%A2%D7%A9%D7%99%D7%AA-%D7%9C%D7%99-single/1751625703?uo=4",
+        "deezer": "https://www.deezer.com/album/600134732"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "לב שביר",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-09-12",
+      "artist": "Eden Hason & Sasson Efram Shaulov",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לב שביר",
+          "artist": "Eden Hason & Sasson Efram Shaulov",
+          "duration_sec": 220
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%91-%D7%A9%D7%91%D7%99%D7%A8-single/1767961576?uo=4",
+        "deezer": "https://www.deezer.com/album/641907871"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אין מרחק בינינו",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-09-24",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אין מרחק בינינו",
+          "artist": "Eden Hason",
+          "duration_sec": 180
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%99%D7%9F-%D7%9E%D7%A8%D7%97%D7%A7-%D7%91%D7%99%D7%A0%D7%99%D7%A0%D7%95-single/1770287984?uo=4",
+        "deezer": "https://www.deezer.com/album/647747871"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "סוף סוף אני",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-11-17",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "סוף סוף אני",
+          "artist": "Eden Hason",
+          "duration_sec": 225
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A1%D7%95%D7%A3-%D7%A1%D7%95%D7%A3-%D7%90%D7%A0%D7%99-single/1780237969?uo=4",
+        "deezer": "https://www.deezer.com/album/671156051"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "עושה לי צרות (מתוך החזרות למופע פול ווליום)",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-03-23",
+      "artist": "Stilla, Eden Hason & Ness",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "עושה לי צרות (מתוך החזרות למופע פול ווליום)",
+          "artist": "Stilla, Eden Hason & Ness",
+          "duration_sec": 215
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%95%D7%A9%D7%94-%D7%9C%D7%99-%D7%A6%D7%A8%D7%95%D7%AA-%D7%9E%D7%AA%D7%95%D7%9A-%D7%94%D7%97%D7%96%D7%A8%D7%95%D7%AA-%D7%9C%D7%9E%D7%95%D7%A4%D7%A2-%D7%A4%D7%95%D7%9C-%D7%95%D7%95%D7%9C%D7%99%D7%95%D7%9D-single/1805596348?uo=4",
+        "deezer": "https://www.deezer.com/album/735526241"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "מיליון לילות",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-07-01",
+      "artist": "Eden Hason & Osher Cohen",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מיליון לילות",
+          "artist": "Eden Hason & Osher Cohen",
+          "duration_sec": 194
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%99%D7%9C%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%95%D7%AA-single/1823696498?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "צריך אהבה",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-07-10",
+      "artist": "Offer Nissim & Eden Hason",
+      "track_count": 2,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "צריך אהבה",
+          "artist": "Offer Nissim & Eden Hason",
+          "duration_sec": 305
+        },
+        {
+          "disc_number": 1,
+          "track_number": 2,
+          "title": "צריך אהבה (Radio Edit)",
+          "artist": "Offer Nissim & Eden Hason",
+          "duration_sec": 148
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A6%D7%A8%D7%99%D7%9A-%D7%90%D7%94%D7%91%D7%94-single/1825688059?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שמועות",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-08-12",
+      "artist": "עדן חסון",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שמועות",
+          "artist": "עדן חסון",
+          "duration_sec": 169
+        }
+      ],
+      "sources": [
+        "deezer"
+      ],
+      "urls": {
+        "deezer": "https://www.deezer.com/album/801552761"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שמועות (feat. עדי הימלבלוי)",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-08-12",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שמועות (feat. עדי הימלבלוי)",
+          "artist": "Eden Hason",
+          "duration_sec": 170
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%9E%D7%95%D7%A2%D7%95%D7%AA-feat-%D7%A2%D7%93%D7%99-%D7%94%D7%99%D7%9E%D7%9C%D7%91%D7%9C%D7%95%D7%99-single/1831967374?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אליך ה'",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-09-02",
+      "artist": "Eden Hason & Ofer Levi",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אליך ה'",
+          "artist": "Eden Hason & Ofer Levi",
+          "duration_sec": 193
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%9C%D7%99%D7%9A-%D7%94-single/1836960972?uo=4",
+        "deezer": "https://www.deezer.com/album/814000681"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אליך ה׳ - Dj Sinai Afro House Remix (feat. עדן חסון & Ofer Levi)",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-09-08",
+      "artist": "Dj Sinai",
+      "track_count": 1,
+      "tracks": [],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%9C%D7%99%D7%9A-%D7%94-dj-sinai-afro-house-remix-feat-%D7%A2%D7%93%D7%9F-%D7%97%D7%A1%D7%95%D7%9F-ofer/1839036797?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אדם שבור",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-12-18",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אדם שבור",
+          "artist": "Eden Hason",
+          "duration_sec": 211
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%93%D7%9D-%D7%A9%D7%91%D7%95%D7%A8-single/1862153522?uo=4",
+        "deezer": "https://www.deezer.com/album/879315912"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "חוזר לעצמי",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-02-04",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "חוזר לעצמי",
+          "artist": "Eden Hason",
+          "duration_sec": 216
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%97%D7%95%D7%96%D7%A8-%D7%9C%D7%A2%D7%A6%D7%9E%D7%99-single/1873987890?uo=4",
+        "deezer": "https://www.deezer.com/album/910163981"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "עושה שלום",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-03-24",
+      "artist": "Matan Levi & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "עושה שלום",
+          "artist": "Matan Levi & Eden Hason",
+          "duration_sec": 192
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%95%D7%A9%D7%94-%D7%A9%D7%9C%D7%95%D7%9D-single/1887323372?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "כל הברכה שלי",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-05-10",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "כל הברכה שלי",
+          "artist": "Eden Hason",
+          "duration_sec": 176
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9B%D7%9C-%D7%94%D7%91%D7%A8%D7%9B%D7%94-%D7%A9%D7%9C%D7%99-single/1896459483?uo=4",
+        "deezer": "https://www.deezer.com/album/977752751"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "איך שהיא רוקדת",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-05-19",
+      "artist": "Eden Hason, Ofek Adanek & Agam Buhbut",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "איך שהיא רוקדת",
+          "artist": "Eden Hason, Ofek Adanek & Agam Buhbut",
+          "duration_sec": 158
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%99%D7%9A-%D7%A9%D7%94%D7%99%D7%90-%D7%A8%D7%95%D7%A7%D7%93%D7%AA-single/6768723548?uo=4",
+        "deezer": "https://www.deezer.com/album/981170281"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "הלוואי שטוב לך",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-06-10",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "הלוואי שטוב לך",
+          "artist": "Eden Hason",
+          "duration_sec": 197
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%94%D7%9C%D7%95%D7%95%D7%90%D7%99-%D7%A9%D7%98%D7%95%D7%91-%D7%9C%D7%9A-single/6778542208?uo=4",
+        "deezer": "https://www.deezer.com/album/1001234681"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "כולי תפילה",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-07-26",
+      "artist": "Eden Hason & Meydad Tasa",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "כולי תפילה",
+          "artist": "Eden Hason & Meydad Tasa",
+          "duration_sec": 165
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9B%D7%95%D7%9C%D7%99-%D7%AA%D7%A4%D7%99%D7%9C%D7%94-single/6791788909?uo=4",
+        "deezer": "https://www.deezer.com/album/1031131812"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אדם שבור / אהבה ראשונה (מיוחד למצעד הישראלי השנתי תשפ\"ו)",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-08-25",
+      "artist": "Eden Hason, Nadav Hanzis & גלגלצ",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אדם שבור / אהבה ראשונה (מיוחד למצעד הישראלי השנתי תשפ\"ו)",
+          "artist": "Eden Hason, Nadav Hanzis & גלגלצ",
+          "duration_sec": 291
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%93%D7%9D-%D7%A9%D7%91%D7%95%D7%A8-%D7%90%D7%94%D7%91%D7%94-%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%94-%D7%9E%D7%99%D7%95%D7%97%D7%93-%D7%9C%D7%9E%D7%A6%D7%A2%D7%93-%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99-%D7%94%D7%A9%D7%A0%D7%AA%D7%99-%D7%AA%D7%A9%D7%A4-%D7%95-single/6805098479?uo=4",
+        "deezer": "https://www.deezer.com/album/1062633511"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אני את ואלוהים",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-10-20",
+      "artist": "Eyal Golan & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אני את ואלוהים",
+          "artist": "Eyal Golan & Eden Hason",
+          "duration_sec": 184
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%A0%D7%99-%D7%90%D7%AA-%D7%95%D7%90%D7%9C%D7%95%D7%94%D7%99%D7%9D-single/6823196970?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "לא מעניין אותי",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-11-04",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לא מעניין אותי",
+          "artist": "Eden Hason",
+          "duration_sec": 135
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%90-%D7%9E%D7%A2%D7%A0%D7%99%D7%99%D7%9F-%D7%90%D7%95%D7%AA%D7%99-single/6829711490?uo=4",
+        "deezer": "https://www.deezer.com/album/1136655101"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "מטושטש",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-12-09",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מטושטש",
+          "artist": "Eden Hason",
+          "duration_sec": 163
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%98%D7%95%D7%A9%D7%98%D7%A9-single/6844383736?uo=4",
+        "deezer": "https://www.deezer.com/album/1164300722"
+      },
+      "included_in_studio_album": null
+    }
+  ],
+  "all_singles": [
+    {
+      "title": "שמישהו יעצור אותי",
+      "type": "single",
+      "year": 2017,
+      "release_date": "2017-12-24",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "Shemishehu Yaatzor Oti",
+          "artist": "Eden Hason",
+          "duration_sec": 224
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%9E%D7%99%D7%A9%D7%94%D7%95-%D7%99%D7%A2%D7%A6%D7%95%D7%A8-%D7%90%D7%95%D7%AA%D7%99-single/1327532351?uo=4",
+        "deezer": "https://www.deezer.com/album/53783092"
+      },
+      "included_in_studio_album": "שמישהו יעצור אותי (2019)"
+    },
+    {
+      "title": "ילדים כאלה",
+      "type": "single",
+      "year": 2018,
+      "release_date": "2018-05-03",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "ילדים כאלה",
+          "artist": "Eden Hason",
+          "duration_sec": 206
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%99%D7%9C%D7%93%D7%99%D7%9D-%D7%9B%D7%90%D7%9C%D7%94-single/1379107981?uo=4",
+        "deezer": "https://www.deezer.com/album/62829762"
+      },
+      "included_in_studio_album": "שמישהו יעצור אותי (2019)"
+    },
+    {
+      "title": "שיכורים",
+      "type": "single",
+      "year": 2018,
+      "release_date": "2018-08-15",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שיכורים",
+          "artist": "Eden Hason",
+          "duration_sec": 187
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%99%D7%9B%D7%95%D7%A8%D7%99%D7%9D-single/1428592991?uo=4",
+        "deezer": "https://www.deezer.com/album/70871752"
+      },
+      "included_in_studio_album": "שמישהו יעצור אותי (2019)"
+    },
+    {
+      "title": "מתפוצץ לי הראש",
+      "type": "single",
+      "year": 2018,
+      "release_date": "2018-10-22",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מתפוצץ לי הראש",
+          "artist": "Eden Hason",
+          "duration_sec": 184
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%AA%D7%A4%D7%95%D7%A6%D7%A5-%D7%9C%D7%99-%D7%94%D7%A8%D7%90%D7%A9-single/1439669332?uo=4",
+        "deezer": "https://www.deezer.com/album/76217382"
+      },
+      "included_in_studio_album": "שמישהו יעצור אותי (2019)"
+    },
+    {
+      "title": "גם וגם",
+      "type": "single",
+      "year": 2018,
+      "release_date": "2018-11-22",
+      "artist": "MaZeZe & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "גם וגם",
+          "artist": "MaZeZe & Eden Hason",
+          "duration_sec": 178
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%92%D7%9D-%D7%95%D7%92%D7%9D-single/1443869472?uo=4",
+        "deezer": "https://www.deezer.com/album/79386032"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אני מבולבל",
+      "type": "single",
+      "year": 2018,
+      "release_date": "2018-12-11",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אני מבולבל",
+          "artist": "Eden Hason",
+          "duration_sec": 177
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%A0%D7%99-%D7%9E%D7%91%D7%95%D7%9C%D7%91%D7%9C-single/1446251578?uo=4",
+        "deezer": "https://www.deezer.com/album/81520702"
+      },
+      "included_in_studio_album": "שמישהו יעצור אותי (2019)"
+    },
+    {
+      "title": "Girls Like You",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-01-02",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "Girls Like You",
+          "artist": "Eden Hason",
+          "duration_sec": 177
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/girls-like-you-single/1448267791?uo=4",
+        "deezer": "https://www.deezer.com/album/83204262"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "DJ היי",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-01-29",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "DJ היי",
+          "artist": "Eden Hason",
+          "duration_sec": 201
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/dj-%D7%94%D7%99%D7%99-single/1450999869?uo=4",
+        "deezer": "https://www.deezer.com/album/85820012"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "כפיות",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-03-12",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "כפיות",
+          "artist": "Eden Hason",
+          "duration_sec": 181
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9B%D7%A4%D7%99%D7%95%D7%AA-single/1455821108?uo=4",
+        "deezer": "https://www.deezer.com/album/89994582"
+      },
+      "included_in_studio_album": "שמישהו יעצור אותי (2019)"
+    },
+    {
+      "title": "איך את אוהבת",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-03-24",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "איך את אוהבת",
+          "artist": "Eden Hason",
+          "duration_sec": 179
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%99%D7%9A-%D7%90%D7%AA-%D7%90%D7%95%D7%94%D7%91%D7%AA-single/1457361870?uo=4",
+        "deezer": "https://www.deezer.com/album/91203442"
+      },
+      "included_in_studio_album": "שמישהו יעצור אותי (2019)"
+    },
+    {
+      "title": "עיניים",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-03-27",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "עיניים",
+          "artist": "Eden Hason",
+          "duration_sec": 202
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%99%D7%A0%D7%99%D7%99%D7%9D-single/1457549497?uo=4",
+        "deezer": "https://www.deezer.com/album/91436032"
+      },
+      "included_in_studio_album": "שמישהו יעצור אותי (2019)"
+    },
+    {
+      "title": "שונה מהנוף",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-07-03",
+      "artist": "Eden Ben Zaken & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שונה מהנוף",
+          "artist": "Eden Ben Zaken & Eden Hason",
+          "duration_sec": 175
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%95%D7%A0%D7%94-%D7%9E%D7%94%D7%A0%D7%95%D7%A3-single/1471329396?uo=4",
+        "deezer": "https://www.deezer.com/album/102364782"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "כשנגמרת הסופה",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-09-03",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "כשנגמרת הסופה",
+          "artist": "Eden Hason",
+          "duration_sec": 216
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9B%D7%A9%D7%A0%D7%92%D7%9E%D7%A8%D7%AA-%D7%94%D7%A1%D7%95%D7%A4%D7%94-single/1478730063?uo=4",
+        "deezer": "https://www.deezer.com/album/109734472"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "הלב שלי",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-09-19",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "הלב שלי",
+          "artist": "Eden Hason",
+          "duration_sec": 203
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%94%D7%9C%D7%91-%D7%A9%D7%9C%D7%99-single/1480827990?uo=4",
+        "deezer": "https://www.deezer.com/album/111936142"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שמפניה",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-11-17",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שמפניה",
+          "artist": "Eden Hason",
+          "duration_sec": 175
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%9E%D7%A4%D7%A0%D7%99%D7%94-single/1488307862?uo=4",
+        "deezer": "https://www.deezer.com/album/119532552"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "מה עבר עליי",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-12-10",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מה עבר עליי",
+          "artist": "Eden Hason",
+          "duration_sec": 213
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%94-%D7%A2%D7%91%D7%A8-%D7%A2%D7%9C%D7%99%D7%99-single/1491050087?uo=4",
+        "deezer": "https://www.deezer.com/album/122474082"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "Señorita",
+      "type": "single",
+      "year": 2019,
+      "release_date": "2019-12-23",
+      "artist": "Eden Ben Zaken & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "Señorita",
+          "artist": "Eden Ben Zaken & Eden Hason",
+          "duration_sec": 213
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/se%C3%B1orita-single/1492906033?uo=4",
+        "deezer": "https://www.deezer.com/album/124280962"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "את חסרה לי",
+      "type": "single",
+      "year": 2020,
+      "release_date": "2020-02-25",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "את חסרה לי",
+          "artist": "Eden Hason",
+          "duration_sec": 170
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%AA-%D7%97%D7%A1%D7%A8%D7%94-%D7%9C%D7%99-single/1499994504?uo=4",
+        "deezer": "https://www.deezer.com/album/132896272"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "איתך",
+      "type": "single",
+      "year": 2020,
+      "release_date": "2020-04-25",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "איתך",
+          "artist": "Eden Hason",
+          "duration_sec": 163
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%99%D7%AA%D7%9A-single/1510046004?uo=4",
+        "deezer": "https://www.deezer.com/album/144249712"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "אל תשברי לי את הלב",
+      "type": "single",
+      "year": 2020,
+      "release_date": "2020-06-09",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אל תשברי לי את הלב",
+          "artist": "Eden Hason",
+          "duration_sec": 161
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%9C-%D7%AA%D7%A9%D7%91%D7%A8%D7%99-%D7%9C%D7%99-%D7%90%D7%AA-%D7%94%D7%9C%D7%91-single/1516598662?uo=4",
+        "deezer": "https://www.deezer.com/album/152394012"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "שבועיים",
+      "type": "single",
+      "year": 2020,
+      "release_date": "2020-06-16",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שבועיים",
+          "artist": "Eden Hason",
+          "duration_sec": 205
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%91%D7%95%D7%A2%D7%99%D7%99%D7%9D-single/1518546806?uo=4",
+        "deezer": "https://www.deezer.com/album/154720422"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "סיבובים",
+      "type": "single",
+      "year": 2020,
+      "release_date": "2020-07-07",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "סיבובים",
+          "artist": "Eden Hason",
+          "duration_sec": 185
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A1%D7%99%D7%91%D7%95%D7%91%D7%99%D7%9D-single/1521751401?uo=4",
+        "deezer": "https://www.deezer.com/album/158096792"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "אל תעזבי ידיים",
+      "type": "single",
+      "year": 2020,
+      "release_date": "2020-08-05",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אל תעזבי ידיים",
+          "artist": "Eden Hason",
+          "duration_sec": 176
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%9C-%D7%AA%D7%A2%D7%96%D7%91%D7%99-%D7%99%D7%93%D7%99%D7%99%D7%9D-single/1526755713?uo=4",
+        "deezer": "https://www.deezer.com/album/165590832"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שקיעות אדומות",
+      "type": "single",
+      "year": 2020,
+      "release_date": "2020-10-25",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שקיעות אדומות",
+          "artist": "Eden Hason",
+          "duration_sec": 213
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%A7%D7%99%D7%A2%D7%95%D7%AA-%D7%90%D7%93%D7%95%D7%9E%D7%95%D7%AA-single/1536723059?uo=4",
+        "deezer": "https://www.deezer.com/album/180974972"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "באור גדול",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-02-11",
+      "artist": "Eyal Golan & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "באור גדול",
+          "artist": "Eyal Golan & Eden Hason",
+          "duration_sec": 190
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%91%D7%90%D7%95%D7%A8-%D7%92%D7%93%D7%95%D7%9C-single/1737760321?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "גדל לי קצת זקן",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-03-09",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "גדל לי קצת זקן",
+          "artist": "Eden Hason",
+          "duration_sec": 198
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%92%D7%93%D7%9C-%D7%9C%D7%99-%D7%A7%D7%A6%D7%AA-%D7%96%D7%A7%D7%9F-single/1556279428?uo=4",
+        "deezer": "https://www.deezer.com/album/211705072"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "שושנים עצובות (ישראל בידור)",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-04-11",
+      "artist": "Eden Hason, Jasmin Moallem & ישראל בידור",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שושנים עצובות (ישראל בידור)",
+          "artist": "Eden Hason, Jasmin Moallem & ישראל בידור",
+          "duration_sec": 209
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%95%D7%A9%D7%A0%D7%99%D7%9D-%D7%A2%D7%A6%D7%95%D7%91%D7%95%D7%AA-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%91%D7%99%D7%93%D7%95%D7%A8-single/1562146946?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "נוריד ת'חולצה",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-04-29",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "נוריד ת'חולצה",
+          "artist": "Eden Hason",
+          "duration_sec": 158
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A0%D7%95%D7%A8%D7%99%D7%93-%D7%AA%D7%97%D7%95%D7%9C%D7%A6%D7%94-single/1564102031?uo=4",
+        "deezer": "https://www.deezer.com/album/224483202"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "על כפיו יביא",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-05-27",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "על כפיו יביא",
+          "artist": "Eden Hason",
+          "duration_sec": 208
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%9C-%D7%9B%D7%A4%D7%99%D7%95-%D7%99%D7%91%D7%99%D7%90-single/1563939489?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שימי פס",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-06-17",
+      "artist": "Eden Hason & Ella Lee",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שימי פס",
+          "artist": "Eden Hason & Ella Lee",
+          "duration_sec": 192
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%99%D7%9E%D7%99-%D7%A4%D7%A1-single/1571733243?uo=4",
+        "deezer": "https://www.deezer.com/album/236532682"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "שימי פס (Itay Galo Remix)",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-07-01",
+      "artist": "Eden Hason, Ella Lee & Itay Galo",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שימי פס (Itay Galo Remix)",
+          "artist": "Eden Hason, Ella Lee & Itay Galo",
+          "duration_sec": 304
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%99%D7%9E%D7%99-%D7%A4%D7%A1-itay-galo-remix-single/1574476241?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "מבטיח",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-08-10",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מבטיח",
+          "artist": "Eden Hason",
+          "duration_sec": 187
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%91%D7%98%D7%99%D7%97-single/1580080807?uo=4",
+        "deezer": "https://www.deezer.com/album/250045692"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "מדליקה לי הכל",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-10-26",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מדליקה לי הכל",
+          "artist": "Eden Hason",
+          "duration_sec": 205
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%93%D7%9C%D7%99%D7%A7%D7%94-%D7%9C%D7%99-%D7%94%D7%9B%D7%9C-single/1592212362?uo=4",
+        "deezer": "https://www.deezer.com/album/268436962"
+      },
+      "included_in_studio_album": "אלבום 2 (2021)"
+    },
+    {
+      "title": "לא מרגיש טוב",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-11-28",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לא מרגיש טוב",
+          "artist": "Eden Hason",
+          "duration_sec": 160
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%90-%D7%9E%D7%A8%D7%92%D7%99%D7%A9-%D7%98%D7%95%D7%91-single/1596609590?uo=4",
+        "deezer": "https://www.deezer.com/album/274097352"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "פילטרים יפים",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-12-04",
+      "artist": "Eden Ben Zaken & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "פילטרים יפים",
+          "artist": "Eden Ben Zaken & Eden Hason",
+          "duration_sec": 183
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A4%D7%99%D7%9C%D7%98%D7%A8%D7%99%D7%9D-%D7%99%D7%A4%D7%99%D7%9D-single/1598730967?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "מה פספסתי",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-12-09",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מה פספסתי",
+          "artist": "Eden Hason",
+          "duration_sec": 140
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%94-%D7%A4%D7%A1%D7%A4%D7%A1%D7%AA%D7%99-single/1599533893?uo=4",
+        "deezer": "https://www.deezer.com/album/279140282"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "כולנו רוצים אהבה",
+      "type": "single",
+      "year": 2021,
+      "release_date": "2021-12-16",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "כולנו רוצים אהבה",
+          "artist": "Eden Hason",
+          "duration_sec": 182
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9B%D7%95%D7%9C%D7%A0%D7%95-%D7%A8%D7%95%D7%A6%D7%99%D7%9D-%D7%90%D7%94%D7%91%D7%94-single/1600683456?uo=4",
+        "deezer": "https://www.deezer.com/album/280878521"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "ככה כל יום",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-02-09",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "ככה כל יום",
+          "artist": "Eden Hason",
+          "duration_sec": 175
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9B%D7%9B%D7%94-%D7%9B%D7%9C-%D7%99%D7%95%D7%9D-single/1608053900?uo=4",
+        "deezer": "https://www.deezer.com/album/292158902"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "בואי נישן על זה",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-04-12",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "בואי נישן על זה",
+          "artist": "Eden Hason",
+          "duration_sec": 142
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%91%D7%95%D7%90%D7%99-%D7%A0%D7%99%D7%A9%D7%9F-%D7%A2%D7%9C-%D7%96%D7%94-single/1617169691?uo=4",
+        "deezer": "https://www.deezer.com/album/307328337"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "עושה לי צרות",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-05-22",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "עושה לי צרות",
+          "artist": "Eden Hason",
+          "duration_sec": 158
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%95%D7%A9%D7%94-%D7%9C%D7%99-%D7%A6%D7%A8%D7%95%D7%AA-single/1625553720?uo=4",
+        "deezer": "https://www.deezer.com/album/320505017"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "מטפסים על הקירות",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-08-09",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מטפסים על הקירות",
+          "artist": "Eden Hason",
+          "duration_sec": 167
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%98%D7%A4%D7%A1%D7%99%D7%9D-%D7%A2%D7%9C-%D7%94%D7%A7%D7%99%D7%A8%D7%95%D7%AA-single/1638298002?uo=4",
+        "deezer": "https://www.deezer.com/album/343545427"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אל יקר",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-09-22",
+      "artist": "Mor & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אל יקר",
+          "artist": "Mor & Eden Hason",
+          "duration_sec": 181
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%9C-%D7%99%D7%A7%D7%A8-single/1646090283?uo=4",
+        "deezer": "https://www.deezer.com/album/358443397"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "את חסרה לי & אורות",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-10-02",
+      "artist": "Avraham Tal & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "את חסרה לי & אורות",
+          "artist": "Avraham Tal & Eden Hason",
+          "duration_sec": 269
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%AA-%D7%97%D7%A1%D7%A8%D7%94-%D7%9C%D7%99-%D7%90%D7%95%D7%A8%D7%95%D7%AA-single/1647867717?uo=4",
+        "deezer": "https://www.deezer.com/album/362094157"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "עד שתבואי עד אליי",
+      "type": "single",
+      "year": 2022,
+      "release_date": "2022-11-29",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "עד שתבואי עד אליי",
+          "artist": "Eden Hason",
+          "duration_sec": 199
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%93-%D7%A9%D7%AA%D7%91%D7%95%D7%90%D7%99-%D7%A2%D7%93-%D7%90%D7%9C%D7%99%D7%99-single/1656238033?uo=4",
+        "deezer": "https://www.deezer.com/album/379713937"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שוב",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-02-21",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שוב",
+          "artist": "Eden Hason",
+          "duration_sec": 191
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%95%D7%91-single/1671767822?uo=4",
+        "deezer": "https://www.deezer.com/album/407634717"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אז מה עכשיו",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-03-14",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אז מה עכשיו",
+          "artist": "Eden Hason",
+          "duration_sec": 151
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%96-%D7%9E%D7%94-%D7%A2%D7%9B%D7%A9%D7%99%D7%95-single/1677055807?uo=4",
+        "deezer": "https://www.deezer.com/album/416921817"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "לאהוב אותך כל יום",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-05-18",
+      "artist": "Doli & Penn & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לאהוב אותך כל יום",
+          "artist": "Doli & Penn & Eden Hason",
+          "duration_sec": 212
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%90%D7%94%D7%95%D7%91-%D7%90%D7%95%D7%AA%D7%9A-%D7%9B%D7%9C-%D7%99%D7%95%D7%9D-single/1688447577?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "חישגוזים",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-06-22",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "חישגוזים",
+          "artist": "Eden Hason",
+          "duration_sec": 172
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%97%D7%99%D7%A9%D7%92%D7%95%D7%96%D7%99%D7%9D-single/1693044037?uo=4",
+        "deezer": "https://www.deezer.com/album/454224175"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "החיים לפניי",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-06-25",
+      "artist": "Eden Hason & Itay Galo",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "החיים לפניי",
+          "artist": "Eden Hason & Itay Galo",
+          "duration_sec": 177
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%94%D7%97%D7%99%D7%99%D7%9D-%D7%9C%D7%A4%D7%A0%D7%99%D7%99-single/1694113168?uo=4",
+        "deezer": "https://www.deezer.com/album/456870095"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "לא תראה אותי בוכה",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-06-25",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לא תראה אותי בוכה",
+          "artist": "Eden Hason",
+          "duration_sec": 219
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%90-%D7%AA%D7%A8%D7%90%D7%94-%D7%90%D7%95%D7%AA%D7%99-%D7%91%D7%95%D7%9B%D7%94-single/1694025730?uo=4",
+        "deezer": "https://www.deezer.com/album/456870075"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "ישיבות",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-07-13",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "ישיבות",
+          "artist": "Eden Hason",
+          "duration_sec": 150
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%99%D7%A9%D7%99%D7%91%D7%95%D7%AA-single/1696625030?uo=4",
+        "deezer": "https://www.deezer.com/album/462864995"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "לא שותה לא מעשן",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-07-13",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לא שותה לא מעשן",
+          "artist": "Eden Hason",
+          "duration_sec": 174
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%90-%D7%A9%D7%95%D7%AA%D7%94-%D7%9C%D7%90-%D7%9E%D7%A2%D7%A9%D7%9F-single/1696624812?uo=4",
+        "deezer": "https://www.deezer.com/album/462865015"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "לא תראה אותי בוכה (Rock N Roll cover version)",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-08-21",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לא תראה אותי בוכה (Rock N Roll cover version)",
+          "artist": "Eden Hason",
+          "duration_sec": 95
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%90-%D7%AA%D7%A8%D7%90%D7%94-%D7%90%D7%95%D7%AA%D7%99-%D7%91%D7%95%D7%9B%D7%94-rock-n-roll-cover-version-single/1703568583?uo=4",
+        "deezer": "https://www.deezer.com/album/478736955"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שניפגש רק בשמחות",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-09-12",
+      "artist": "Hadag Nahash & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שניפגש רק בשמחות",
+          "artist": "Hadag Nahash & Eden Hason",
+          "duration_sec": 194
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%A0%D7%99%D7%A4%D7%92%D7%A9-%D7%A8%D7%A7-%D7%91%D7%A9%D7%9E%D7%97%D7%95%D7%AA-single/1705701298?uo=4",
+        "deezer": "https://www.deezer.com/album/484199315"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אנחנו זה גורל",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-11-12",
+      "artist": "Sarit Hadad & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אנחנו זה גורל",
+          "artist": "Sarit Hadad & Eden Hason",
+          "duration_sec": 198
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%A0%D7%97%D7%A0%D7%95-%D7%96%D7%94-%D7%92%D7%95%D7%A8%D7%9C-single/1715916789?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "מילה טובה (feat. Assaf Amdursky, Keren Peles, Ran Danker, Eden Hason, Shiri Maimon & Itay Levi)",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-11-21",
+      "artist": "הכוכב הבא",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מילה טובה (feat. Assaf Amdursky, Keren Peles, Ran Danker, Eden Hason, Shiri Maimon & Itay Levi)",
+          "artist": "הכוכב הבא",
+          "duration_sec": 170
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%99%D7%9C%D7%94-%D7%98%D7%95%D7%91%D7%94-feat-assaf-amdursky-keren-peles-ran-danker/1717576396?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אהובה שלי",
+      "type": "single",
+      "year": 2023,
+      "release_date": "2023-12-10",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אהובה שלי",
+          "artist": "Eden Hason",
+          "duration_sec": 220
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%94%D7%95%D7%91%D7%94-%D7%A9%D7%9C%D7%99-single/1719966251?uo=4",
+        "deezer": "https://www.deezer.com/album/520627882"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "צוחקת ובוכה",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-01-30",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "צוחקת ובוכה",
+          "artist": "Eden Hason",
+          "duration_sec": 236
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A6%D7%95%D7%97%D7%A7%D7%AA-%D7%95%D7%91%D7%95%D7%9B%D7%94-single/1728010169?uo=4",
+        "deezer": "https://www.deezer.com/album/540986062"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אין אותי",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-04-11",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אין אותי",
+          "artist": "Eden Hason",
+          "duration_sec": 181
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%99%D7%9F-%D7%90%D7%95%D7%AA%D7%99-single/1740475964?uo=4",
+        "deezer": "https://www.deezer.com/album/571564431"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שיבולים (מתוך טקס פרס ישראל 2024)",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-05-20",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שיבולים (מתוך טקס פרס ישראל 2024)",
+          "artist": "Eden Hason",
+          "duration_sec": 210
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%99%D7%91%D7%95%D7%9C%D7%99%D7%9D-%D7%9E%D7%AA%D7%95%D7%9A-%D7%98%D7%A7%D7%A1-%D7%A4%D7%A8%D7%A1-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-2024-single/1747557069?uo=4",
+        "deezer": "https://www.deezer.com/album/590166062"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "חורף באילת",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-06-17",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "חורף באילת",
+          "artist": "Eden Hason",
+          "duration_sec": 188
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%97%D7%95%D7%A8%D7%A3-%D7%91%D7%90%D7%99%D7%9C%D7%AA-single/1751468390?uo=4",
+        "deezer": "https://www.deezer.com/album/599983152"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "מה עשית לי",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-06-17",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מה עשית לי",
+          "artist": "Eden Hason",
+          "duration_sec": 161
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%94-%D7%A2%D7%A9%D7%99%D7%AA-%D7%9C%D7%99-single/1751625703?uo=4",
+        "deezer": "https://www.deezer.com/album/600134732"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "לב שביר",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-09-12",
+      "artist": "Eden Hason & Sasson Efram Shaulov",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לב שביר",
+          "artist": "Eden Hason & Sasson Efram Shaulov",
+          "duration_sec": 220
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%91-%D7%A9%D7%91%D7%99%D7%A8-single/1767961576?uo=4",
+        "deezer": "https://www.deezer.com/album/641907871"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אין מרחק בינינו",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-09-24",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אין מרחק בינינו",
+          "artist": "Eden Hason",
+          "duration_sec": 180
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%99%D7%9F-%D7%9E%D7%A8%D7%97%D7%A7-%D7%91%D7%99%D7%A0%D7%99%D7%A0%D7%95-single/1770287984?uo=4",
+        "deezer": "https://www.deezer.com/album/647747871"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "סוף סוף אני",
+      "type": "single",
+      "year": 2024,
+      "release_date": "2024-11-17",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "סוף סוף אני",
+          "artist": "Eden Hason",
+          "duration_sec": 225
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A1%D7%95%D7%A3-%D7%A1%D7%95%D7%A3-%D7%90%D7%A0%D7%99-single/1780237969?uo=4",
+        "deezer": "https://www.deezer.com/album/671156051"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "הפעם זה זה",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-01-13",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "הפעם זה זה",
+          "artist": "Eden Hason",
+          "duration_sec": 199
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%94%D7%A4%D7%A2%D7%9D-%D7%96%D7%94-%D7%96%D7%94-single/1790067939?uo=4",
+        "deezer": "https://www.deezer.com/album/696464861"
+      },
+      "included_in_studio_album": "תדר 4 (2025)"
+    },
+    {
+      "title": "תדר",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-01-21",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "תדר",
+          "artist": "Eden Hason",
+          "duration_sec": 179
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%AA%D7%93%D7%A8-single/1789104978?uo=4",
+        "deezer": "https://www.deezer.com/album/693813531"
+      },
+      "included_in_studio_album": "תדר 4 (2025)"
+    },
+    {
+      "title": "חברה משוגעת",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-01-27",
+      "artist": "Eden Hason & Margalit Tzan׳ani",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "חברה משוגעת",
+          "artist": "Eden Hason & Margalit Tzan׳ani",
+          "duration_sec": 160
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%97%D7%91%D7%A8%D7%94-%D7%9E%D7%A9%D7%95%D7%92%D7%A2%D7%AA-single/1791941074?uo=4",
+        "deezer": "https://www.deezer.com/album/701403691"
+      },
+      "included_in_studio_album": "תדר 4 (2025)"
+    },
+    {
+      "title": "עושה לי צרות (מתוך החזרות למופע פול ווליום)",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-03-23",
+      "artist": "Stilla, Eden Hason & Ness",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "עושה לי צרות (מתוך החזרות למופע פול ווליום)",
+          "artist": "Stilla, Eden Hason & Ness",
+          "duration_sec": 215
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%95%D7%A9%D7%94-%D7%9C%D7%99-%D7%A6%D7%A8%D7%95%D7%AA-%D7%9E%D7%AA%D7%95%D7%9A-%D7%94%D7%97%D7%96%D7%A8%D7%95%D7%AA-%D7%9C%D7%9E%D7%95%D7%A4%D7%A2-%D7%A4%D7%95%D7%9C-%D7%95%D7%95%D7%9C%D7%99%D7%95%D7%9D-single/1805596348?uo=4",
+        "deezer": "https://www.deezer.com/album/735526241"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "מיליון לילות",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-07-01",
+      "artist": "Eden Hason & Osher Cohen",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מיליון לילות",
+          "artist": "Eden Hason & Osher Cohen",
+          "duration_sec": 194
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%99%D7%9C%D7%99%D7%95%D7%9F-%D7%9C%D7%99%D7%9C%D7%95%D7%AA-single/1823696498?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "צריך אהבה",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-07-10",
+      "artist": "Offer Nissim & Eden Hason",
+      "track_count": 2,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "צריך אהבה",
+          "artist": "Offer Nissim & Eden Hason",
+          "duration_sec": 305
+        },
+        {
+          "disc_number": 1,
+          "track_number": 2,
+          "title": "צריך אהבה (Radio Edit)",
+          "artist": "Offer Nissim & Eden Hason",
+          "duration_sec": 148
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A6%D7%A8%D7%99%D7%9A-%D7%90%D7%94%D7%91%D7%94-single/1825688059?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שמועות",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-08-12",
+      "artist": "עדן חסון",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שמועות",
+          "artist": "עדן חסון",
+          "duration_sec": 169
+        }
+      ],
+      "sources": [
+        "deezer"
+      ],
+      "urls": {
+        "deezer": "https://www.deezer.com/album/801552761"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "שמועות (feat. עדי הימלבלוי)",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-08-12",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "שמועות (feat. עדי הימלבלוי)",
+          "artist": "Eden Hason",
+          "duration_sec": 170
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A9%D7%9E%D7%95%D7%A2%D7%95%D7%AA-feat-%D7%A2%D7%93%D7%99-%D7%94%D7%99%D7%9E%D7%9C%D7%91%D7%9C%D7%95%D7%99-single/1831967374?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אליך ה'",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-09-02",
+      "artist": "Eden Hason & Ofer Levi",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אליך ה'",
+          "artist": "Eden Hason & Ofer Levi",
+          "duration_sec": 193
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%9C%D7%99%D7%9A-%D7%94-single/1836960972?uo=4",
+        "deezer": "https://www.deezer.com/album/814000681"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אליך ה׳ - Dj Sinai Afro House Remix (feat. עדן חסון & Ofer Levi)",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-09-08",
+      "artist": "Dj Sinai",
+      "track_count": 1,
+      "tracks": [],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%9C%D7%99%D7%9A-%D7%94-dj-sinai-afro-house-remix-feat-%D7%A2%D7%93%D7%9F-%D7%97%D7%A1%D7%95%D7%9F-ofer/1839036797?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אדם שבור",
+      "type": "single",
+      "year": 2025,
+      "release_date": "2025-12-18",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אדם שבור",
+          "artist": "Eden Hason",
+          "duration_sec": 211
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%93%D7%9D-%D7%A9%D7%91%D7%95%D7%A8-single/1862153522?uo=4",
+        "deezer": "https://www.deezer.com/album/879315912"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "חוזר לעצמי",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-02-04",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "חוזר לעצמי",
+          "artist": "Eden Hason",
+          "duration_sec": 216
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%97%D7%95%D7%96%D7%A8-%D7%9C%D7%A2%D7%A6%D7%9E%D7%99-single/1873987890?uo=4",
+        "deezer": "https://www.deezer.com/album/910163981"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "עושה שלום",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-03-24",
+      "artist": "Matan Levi & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "עושה שלום",
+          "artist": "Matan Levi & Eden Hason",
+          "duration_sec": 192
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%A2%D7%95%D7%A9%D7%94-%D7%A9%D7%9C%D7%95%D7%9D-single/1887323372?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "כל הברכה שלי",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-05-10",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "כל הברכה שלי",
+          "artist": "Eden Hason",
+          "duration_sec": 176
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9B%D7%9C-%D7%94%D7%91%D7%A8%D7%9B%D7%94-%D7%A9%D7%9C%D7%99-single/1896459483?uo=4",
+        "deezer": "https://www.deezer.com/album/977752751"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "איך שהיא רוקדת",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-05-19",
+      "artist": "Eden Hason, Ofek Adanek & Agam Buhbut",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "איך שהיא רוקדת",
+          "artist": "Eden Hason, Ofek Adanek & Agam Buhbut",
+          "duration_sec": 158
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%99%D7%9A-%D7%A9%D7%94%D7%99%D7%90-%D7%A8%D7%95%D7%A7%D7%93%D7%AA-single/6768723548?uo=4",
+        "deezer": "https://www.deezer.com/album/981170281"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "הלוואי שטוב לך",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-06-10",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "הלוואי שטוב לך",
+          "artist": "Eden Hason",
+          "duration_sec": 197
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%94%D7%9C%D7%95%D7%95%D7%90%D7%99-%D7%A9%D7%98%D7%95%D7%91-%D7%9C%D7%9A-single/6778542208?uo=4",
+        "deezer": "https://www.deezer.com/album/1001234681"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "כולי תפילה",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-07-26",
+      "artist": "Eden Hason & Meydad Tasa",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "כולי תפילה",
+          "artist": "Eden Hason & Meydad Tasa",
+          "duration_sec": 165
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9B%D7%95%D7%9C%D7%99-%D7%AA%D7%A4%D7%99%D7%9C%D7%94-single/6791788909?uo=4",
+        "deezer": "https://www.deezer.com/album/1031131812"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אדם שבור / אהבה ראשונה (מיוחד למצעד הישראלי השנתי תשפ\"ו)",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-08-25",
+      "artist": "Eden Hason, Nadav Hanzis & גלגלצ",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אדם שבור / אהבה ראשונה (מיוחד למצעד הישראלי השנתי תשפ\"ו)",
+          "artist": "Eden Hason, Nadav Hanzis & גלגלצ",
+          "duration_sec": 291
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%93%D7%9D-%D7%A9%D7%91%D7%95%D7%A8-%D7%90%D7%94%D7%91%D7%94-%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%94-%D7%9E%D7%99%D7%95%D7%97%D7%93-%D7%9C%D7%9E%D7%A6%D7%A2%D7%93-%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99-%D7%94%D7%A9%D7%A0%D7%AA%D7%99-%D7%AA%D7%A9%D7%A4-%D7%95-single/6805098479?uo=4",
+        "deezer": "https://www.deezer.com/album/1062633511"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "אני את ואלוהים",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-10-20",
+      "artist": "Eyal Golan & Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "אני את ואלוהים",
+          "artist": "Eyal Golan & Eden Hason",
+          "duration_sec": 184
+        }
+      ],
+      "sources": [
+        "apple_music"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%90%D7%A0%D7%99-%D7%90%D7%AA-%D7%95%D7%90%D7%9C%D7%95%D7%94%D7%99%D7%9D-single/6823196970?uo=4"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "לא מעניין אותי",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-11-04",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "לא מעניין אותי",
+          "artist": "Eden Hason",
+          "duration_sec": 135
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9C%D7%90-%D7%9E%D7%A2%D7%A0%D7%99%D7%99%D7%9F-%D7%90%D7%95%D7%AA%D7%99-single/6829711490?uo=4",
+        "deezer": "https://www.deezer.com/album/1136655101"
+      },
+      "included_in_studio_album": null
+    },
+    {
+      "title": "מטושטש",
+      "type": "single",
+      "year": 2026,
+      "release_date": "2026-12-09",
+      "artist": "Eden Hason",
+      "track_count": 1,
+      "tracks": [
+        {
+          "disc_number": 1,
+          "track_number": 1,
+          "title": "מטושטש",
+          "artist": "Eden Hason",
+          "duration_sec": 163
+        }
+      ],
+      "sources": [
+        "apple_music",
+        "deezer"
+      ],
+      "urls": {
+        "apple_music": "https://music.apple.com/il/album/%D7%9E%D7%98%D7%95%D7%A9%D7%98%D7%A9-single/6844383736?uo=4",
+        "deezer": "https://www.deezer.com/album/1164300722"
+      },
+      "included_in_studio_album": null
+    }
+  ]
+}
